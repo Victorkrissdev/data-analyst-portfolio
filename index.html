@@ -1,0 +1,707 @@
+<!-- index.html -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Data Analyst portfolio — dark, modern, responsive single-page site." />
+  <title>[YOUR NAME] — Data Analyst Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+    <script defer src="script.js"></script>
+</head>
+
+<body>
+  <!-- Skip link for keyboard users -->
+  <a class="skip-link" href="#content">Skip to content</a>
+
+  <!-- Ambient background glow -->
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <div class="page">
+    <!-- =========================
+         SIDEBAR (LEFT COLUMN)
+         ========================= -->
+    <aside class="sidebar" aria-label="Sidebar">
+      <div class="sidebar__inner">
+        <!-- Identity card -->
+        <section class="card card--hero reveal">
+          <p class="eyebrow">Hi there! I’m</p>
+          <h1 class="name">[YOUR NAME]</h1>
+          <p class="role">Data Analyst / IT &amp; Data Analytics</p>
+
+          <p class="muted small">
+            Interested in analytics, dashboards, and practical problem-solving using SQL/Python/BI tools,
+            supported by an IT + data background.
+          </p>
+
+          <!-- Mini navigation -->
+          <nav class="mini-nav" aria-label="On-page navigation">
+            <a class="mini-nav__link" href="#skills">Skills</a>
+            <a class="mini-nav__link" href="#tools">Tools</a>
+            <a class="mini-nav__link" href="#education">Education</a>
+            <a class="mini-nav__link" href="#certifications">Certifications</a>
+            <a class="mini-nav__link" href="#projects">Projects</a>
+            <a class="mini-nav__link" href="#contact">Contact</a>
+          </nav>
+        </section>
+
+        <!-- Get in touch -->
+        <section class="stack reveal" aria-labelledby="get-in-touch">
+          <h2 class="section-title" id="get-in-touch">Get in touch</h2>
+
+          <div class="card contact-card">
+            <div class="contact-card__row">
+              <div class="icon-wrap" aria-hidden="true">
+                <!-- mail icon -->
+                <svg viewBox="0 0 24 24" class="icon" aria-hidden="true">
+                  <path d="M4 6h16v12H4z" fill="none" stroke="currentColor" stroke-width="1.8" />
+                  <path d="M4 7l8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                </svg>
+              </div>
+              <div>
+                <p class="label">Email</p>
+                <a class="value" href="mailto:[your.email@example.com]" id="emailLink">[your.email@example.com]</a>
+              </div>
+            </div>
+
+            <button class="btn btn--ghost" type="button" id="copyEmailBtn" data-copy="[your.email@example.com]">
+              <span class="btn__icon" aria-hidden="true">
+                <!-- copy icon -->
+                <svg viewBox="0 0 24 24" class="icon">
+                  <path d="M9 9h10v12H9z" fill="none" stroke="currentColor" stroke-width="1.8" />
+                  <path d="M5 15H4a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h9a1 1 0 0 1 1 1v1"
+                        fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                </svg>
+              </span>
+              Copy email
+            </button>
+            <p class="hint" id="copyEmailHint" aria-live="polite"></p>
+          </div>
+
+          <div class="card contact-card">
+            <div class="contact-card__row">
+              <div class="icon-wrap" aria-hidden="true">
+                <!-- phone icon -->
+                <svg viewBox="0 0 24 24" class="icon" aria-hidden="true">
+                  <path d="M7 3h3l2 5-2 1c1 3 3 5 6 6l1-2 5 2v3c0 1-1 2-2 2C10 20 4 14 4 6c0-1 1-2 2-2z"
+                        fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <div>
+                <p class="label">Phone</p>
+                <a class="value" href="tel:[+44...]" aria-label="Phone number">[+44 ...]</a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Certifications (sidebar) -->
+        <section class="stack reveal" aria-labelledby="certs-mini">
+          <h2 class="section-title" id="certs-mini">Certifications</h2>
+
+          <div class="card">
+            <ul class="list list--tight">
+              <li class="list__item">
+                <span class="dot" aria-hidden="true"></span>
+                <div class="list__content">
+                  <p class="list__title">Certificate of Completion (Intern- Growth School)</p>
+                  <p class="list__meta">2026</p>
+                </div>
+              </li>
+
+              <li class="list__item">
+                <span class="dot" aria-hidden="true"></span>
+                <div class="list__content">
+                  <p class="list__title">HCIA Datacom Certification (Huawei)</p>
+                  <p class="list__meta">November 2024</p>
+                </div>
+              </li>
+
+              <li class="list__item">
+                <span class="dot" aria-hidden="true"></span>
+                <div class="list__content">
+                  <p class="list__title">National Youth Service Corp (NYSC Certificate)</p>
+                  <p class="list__meta">August 2024</p>
+                </div>
+              </li>
+
+              <li class="list__item">
+                <span class="dot" aria-hidden="true"></span>
+                <div class="list__content">
+                  <p class="list__title">Certificate of Apprenticeship (Thetasoft)</p>
+                  <p class="list__meta">May 2024</p>
+                </div>
+              </li>
+
+              <li class="list__item">
+                <span class="dot" aria-hidden="true"></span>
+                <div class="list__content">
+                  <p class="list__title">Certificate of Apprenticeship (Thetasoft)</p>
+                  <p class="list__meta">May 2023</p>
+                </div>
+              </li>
+
+              <li class="list__item">
+                <span class="dot" aria-hidden="true"></span>
+                <div class="list__content">
+                  <p class="list__title">Internet Communications and Technology Services (ILT)</p>
+                  <p class="list__meta">December 2020</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </section>
+      </div>
+    </aside>
+
+    <!-- =========================
+         MAIN (RIGHT COLUMN)
+         ========================= -->
+    <main class="main" id="content" tabindex="-1">
+      <!-- Top header with link pills -->
+      <header class="header reveal">
+        <div class="header__copy">
+          <p class="eyebrow">Portfolio</p>
+          <h2 class="headline">Data Analyst / IT &amp; Data Analytics</h2>
+          <p class="muted">
+            I enjoy turning messy data into clear insights through cleaning, analysis, and dashboarding.
+            My focus is on practical reporting, strong fundamentals (SQL/Python), and clear communication.
+          </p>
+        </div>
+
+        <div class="pill-row" aria-label="External links">
+          <a class="pill" href="https://linkedin.com/in/your-handle" target="_blank" rel="noopener noreferrer">
+            <span class="pill__icon" aria-hidden="true">
+              <!-- LinkedIn icon -->
+              <svg viewBox="0 0 24 24" class="icon">
+                <path d="M6.5 6.8A1.9 1.9 0 1 1 6.5 3a1.9 1.9 0 0 1 0 3.8Z" fill="currentColor"/>
+                <path d="M5 9h3v12H5z" fill="currentColor"/>
+                <path d="M10 9h3v1.7c.5-1 1.7-2 3.7-2 3 0 4.3 1.9 4.3 5.3V21h-3v-6c0-1.8-.4-3.1-2.1-3.1-1.3 0-2.2.9-2.5 1.8-.1.3-.1.8-.1 1.2V21h-3z"
+                      fill="currentColor"/>
+              </svg>
+            </span>
+            LinkedIn
+          </a>
+
+          <a class="pill" href="https://github.com/your-handle" target="_blank" rel="noopener noreferrer">
+            <span class="pill__icon" aria-hidden="true">
+              <!-- GitHub icon (simple) -->
+              <svg viewBox="0 0 24 24" class="icon">
+                <path fill="currentColor" d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.8c-2.9.6-3.5-1.2-3.5-1.2-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.6 1 1.6 1 .9 1.6 2.4 1.1 3 .9.1-.7.4-1.1.7-1.4-2.3-.3-4.7-1.2-4.7-5.2 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.6 0 0 .8-.3 2.7 1a9.4 9.4 0 0 1 5 0c1.9-1.3 2.7-1 2.7-1 .5 1.3.2 2.3.1 2.6.6.7 1 1.6 1 2.7 0 4-2.4 4.9-4.7 5.2.4.3.8 1 .8 2.1v3.1c0 .3.2.6.7.5A10 10 0 0 0 12 2Z"/>
+              </svg>
+            </span>
+            GitHub
+          </a>
+
+          <a class="pill" href="https://public.tableau.com/app/profile/your-handle" target="_blank" rel="noopener noreferrer">
+            <span class="pill__icon" aria-hidden="true">
+              <!-- Chart icon -->
+              <svg viewBox="0 0 24 24" class="icon">
+                <path d="M5 19V5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                <path d="M5 19h14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                <path d="M8 16v-6M12 16V8M16 16v-3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+              </svg>
+            </span>
+            Tableau Public
+          </a>
+        </div>
+      </header>
+
+      <!-- =========================
+           MY SKILLS
+           ========================= -->
+      <section class="section reveal" id="skills" aria-labelledby="skills-title">
+        <div class="section__head">
+          <h2 id="skills-title">My Skills</h2>
+          <p class="muted">A mix of your provided strengths and a clearly labeled general/core analytics toolkit.</p>
+        </div>
+
+        <div class="grid-2">
+          <!-- Provided skills -->
+          <article class="card">
+            <h3 class="card__title">Provided Skills</h3>
+
+            <div class="skill-list" role="list">
+              <div class="skill-row" role="listitem">
+                <span class="skill-row__icon" aria-hidden="true">
+                  <!-- code icon -->
+                  <svg viewBox="0 0 24 24" class="icon">
+                    <path d="M9 18 3 12l6-6M15 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M11 19 13 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                  </svg>
+                </span>
+                <div class="skill-row__content">
+                  <p class="skill-row__title">Programming &amp; Web Development</p>
+                  <p class="skill-row__desc">Python, HTML, CSS, JavaScript</p>
+                </div>
+              </div>
+
+              <div class="skill-row" role="listitem">
+                <span class="skill-row__icon" aria-hidden="true">
+                  <!-- database icon -->
+                  <svg viewBox="0 0 24 24" class="icon">
+                    <ellipse cx="12" cy="6" rx="7" ry="3" fill="none" stroke="currentColor" stroke-width="1.8"/>
+                    <path d="M5 6v6c0 1.7 3.1 3 7 3s7-1.3 7-3V6" fill="none" stroke="currentColor" stroke-width="1.8"/>
+                    <path d="M5 12v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6" fill="none" stroke="currentColor" stroke-width="1.8"/>
+                  </svg>
+                </span>
+                <div class="skill-row__content">
+                  <p class="skill-row__title">Database Management</p>
+                  <p class="skill-row__desc">MySQL, MongoDB</p>
+                </div>
+              </div>
+
+              <div class="skill-row" role="listitem">
+                <span class="skill-row__icon" aria-hidden="true">
+                  <!-- cloud icon -->
+                  <svg viewBox="0 0 24 24" class="icon">
+                    <path d="M8 18h10a4 4 0 0 0 .5-8 6 6 0 0 0-11.5 1.5A3.5 3.5 0 0 0 8 18Z"
+                          fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+                <div class="skill-row__content">
+                  <p class="skill-row__title">Cloud Computing</p>
+                  <p class="skill-row__desc">Google Drive, AWS basics</p>
+                </div>
+              </div>
+
+              <div class="skill-row" role="listitem">
+                <span class="skill-row__icon" aria-hidden="true">
+                  <!-- brain/ML icon -->
+                  <svg viewBox="0 0 24 24" class="icon">
+                    <path d="M9 4a3 3 0 0 0-3 3v1a3 3 0 0 0 0 6v3a3 3 0 0 0 3 3"
+                          fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                    <path d="M15 4a3 3 0 0 1 3 3v1a3 3 0 0 1 0 6v3a3 3 0 0 1-3 3"
+                          fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                    <path d="M9 8h6M9 12h6M9 16h6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                  </svg>
+                </span>
+                <div class="skill-row__content">
+                  <p class="skill-row__title">Machine Learning &amp; Data Science Workflows</p>
+                  <p class="skill-row__desc">Modeling basics, experimentation, and practical analysis pipelines</p>
+                </div>
+              </div>
+
+              <div class="skill-row" role="listitem">
+                <span class="skill-row__icon" aria-hidden="true">
+                  <!-- network icon -->
+                  <svg viewBox="0 0 24 24" class="icon">
+                    <path d="M12 3v6M12 15v6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                    <path d="M5 10h14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                    <circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="1.8"/>
+                  </svg>
+                </span>
+                <div class="skill-row__content">
+                  <p class="skill-row__title">Network Configuration &amp; Troubleshooting</p>
+                  <p class="skill-row__desc">Connectivity checks, basic setup, issue isolation</p>
+                </div>
+              </div>
+
+              <div class="skill-row" role="listitem">
+                <span class="skill-row__icon" aria-hidden="true">
+                  <!-- headset/support icon -->
+                  <svg viewBox="0 0 24 24" class="icon">
+                    <path d="M4 12a8 8 0 0 1 16 0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                    <path d="M4 12v4a2 2 0 0 0 2 2h1v-6H6a2 2 0 0 0-2 2Z"
+                          fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+                    <path d="M20 12v4a2 2 0 0 1-2 2h-1v-6h1a2 2 0 0 1 2 2Z"
+                          fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+                <div class="skill-row__content">
+                  <p class="skill-row__title">IT Helpdesk &amp; Customer Support</p>
+                  <p class="skill-row__desc">Ticket handling, diagnostics, user-friendly communication</p>
+                </div>
+              </div>
+
+              <div class="skill-row" role="listitem">
+                <span class="skill-row__icon" aria-hidden="true">
+                  <!-- app/ERP icon -->
+                  <svg viewBox="0 0 24 24" class="icon">
+                    <path d="M6 4h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Z"
+                          fill="none" stroke="currentColor" stroke-width="1.8"/>
+                    <path d="M8 9h8M8 13h8M8 17h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                  </svg>
+                </span>
+                <div class="skill-row__content">
+                  <p class="skill-row__title">ERP &amp; CRM Software Management</p>
+                  <p class="skill-row__desc">User support, configuration basics, workflow familiarity</p>
+                </div>
+              </div>
+
+              <div class="skill-row" role="listitem">
+                <span class="skill-row__icon" aria-hidden="true">
+                  <!-- spark/AI icon -->
+                  <svg viewBox="0 0 24 24" class="icon">
+                    <path d="M12 2l1.2 4.2L17 8l-3.8 1.8L12 14l-1.2-4.2L7 8l3.8-1.8L12 2Z"
+                          fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+                    <path d="M5 14l.8 2.8L8.5 18l-2.7 1.2L5 22l-.8-2.8L1.5 18l2.7-1.2L5 14Z"
+                          fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+                <div class="skill-row__content">
+                  <p class="skill-row__title">GenAI &amp; Data Analytics</p>
+                  <p class="skill-row__desc">Using AI to speed up analysis, documentation, and exploration</p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- General/core DA skills -->
+          <article class="card">
+            <div class="card__title-row">
+              <h3 class="card__title">Core Data Analyst Skills <span class="badge badge--muted">general</span></h3>
+            </div>
+
+            <div class="skill-list" role="list">
+              <div class="skill-row" role="listitem">
+                <span class="skill-row__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" class="icon">
+                    <path d="M6 7h12M6 12h12M6 17h12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                    <path d="M4 7h0M4 12h0M4 17h0" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+                  </svg>
+                </span>
+                <div class="skill-row__content">
+                  <p class="skill-row__title">SQL</p>
+                  <p class="skill-row__desc">Joins, CTEs, window functions, query optimization</p>
+                </div>
+              </div>
+
+              <div class="skill-row" role="listitem">
+                <span class="skill-row__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" class="icon">
+                    <path d="M4 6h16v12H4z" fill="none" stroke="currentColor" stroke-width="1.8"/>
+                    <path d="M8 10h8M8 14h6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                  </svg>
+                </span>
+                <div class="skill-row__content">
+                  <p class="skill-row__title">Excel</p>
+                  <p class="skill-row__desc">Pivot tables, Power Query, formulas, validation</p>
+                </div>
+              </div>
+
+              <div class="skill-row" role="listitem">
+                <span class="skill-row__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" class="icon">
+                    <path d="M5 19V5M5 19h14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                    <path d="M8 16l3-3 2 2 4-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+                <div class="skill-row__content">
+                  <p class="skill-row__title">BI &amp; Dashboards</p>
+                  <p class="skill-row__desc">Power BI/Tableau concepts, KPI reporting, visuals</p>
+                </div>
+              </div>
+
+              <div class="skill-row" role="listitem">
+                <span class="skill-row__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" class="icon">
+                    <path d="M4 20V4h16v16z" fill="none" stroke="currentColor" stroke-width="1.8"/>
+                    <path d="M7 15l3-3 3 3 4-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+                <div class="skill-row__content">
+                  <p class="skill-row__title">Data Cleaning &amp; EDA</p>
+                  <p class="skill-row__desc">Data quality checks, outliers, trends, storytelling</p>
+                </div>
+              </div>
+
+              <div class="skill-row" role="listitem">
+                <span class="skill-row__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" class="icon">
+                    <path d="M7 7h10M9 11h6M8 16h8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                    <path d="M6 4h12v16H6z" fill="none" stroke="currentColor" stroke-width="1.8"/>
+                  </svg>
+                </span>
+                <div class="skill-row__content">
+                  <p class="skill-row__title">Documentation &amp; Communication</p>
+                  <p class="skill-row__desc">Clear notes, stakeholder updates, requirements alignment</p>
+                </div>
+              </div>
+
+              <div class="skill-row" role="listitem">
+                <span class="skill-row__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" class="icon">
+                    <path d="M6 18h12M8 6h8M10 10h4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                    <path d="M7 18a5 5 0 1 1 10 0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                  </svg>
+                </span>
+                <div class="skill-row__content">
+                  <p class="skill-row__title">Basic Statistics</p>
+                  <p class="skill-row__desc">Distributions, sampling, A/B testing fundamentals</p>
+                </div>
+              </div>
+
+              <div class="skill-row" role="listitem">
+                <span class="skill-row__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" class="icon">
+                    <path d="M4 12h6l2-3 2 6 2-3h4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M4 19h16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                  </svg>
+                </span>
+                <div class="skill-row__content">
+                  <p class="skill-row__title">ETL Concepts</p>
+                  <p class="skill-row__desc">Data flows, transformations, repeatable reporting</p>
+                </div>
+              </div>
+            </div>
+
+            <p class="hint">
+              <strong>Note:</strong> Items labeled <span class="badge badge--muted">general</span> are common skills in data analytics, not claimed as personal credentials.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- =========================
+           TOOLS
+           ========================= -->
+      <section class="section reveal" id="tools" aria-labelledby="tools-title">
+        <div class="section__head">
+          <h2 id="tools-title">Tools</h2>
+          <p class="muted">Tooling you use (provided) plus a labeled list of common analytics tools (general).</p>
+        </div>
+
+        <div class="card">
+          <div class="chip-grid" role="list">
+            <!-- Provided -->
+            <span class="chip" role="listitem">Google Drive</span>
+            <span class="chip" role="listitem">AWS (basics)</span>
+            <span class="chip" role="listitem">MySQL</span>
+            <span class="chip" role="listitem">MongoDB</span>
+
+            <!-- General/common -->
+            <span class="chip chip--general" role="listitem">Microsoft SQL Server <span class="chip__tag">general</span></span>
+            <span class="chip chip--general" role="listitem">PostgreSQL <span class="chip__tag">general</span></span>
+            <span class="chip chip--general" role="listitem">Power BI <span class="chip__tag">general</span></span>
+            <span class="chip chip--general" role="listitem">Tableau <span class="chip__tag">general</span></span>
+            <span class="chip chip--general" role="listitem">Jupyter <span class="chip__tag">general</span></span>
+            <span class="chip chip--general" role="listitem">VS Code <span class="chip__tag">general</span></span>
+            <span class="chip chip--general" role="listitem">Git <span class="chip__tag">general</span></span>
+            <span class="chip chip--general" role="listitem">GitHub <span class="chip__tag">general</span></span>
+            <span class="chip chip--general" role="listitem">Docker <span class="chip__tag">general</span></span>
+            <span class="chip chip--general" role="listitem">Airflow <span class="chip__tag">general</span></span>
+          </div>
+
+          <p class="hint">
+            Tools with <span class="chip__tag">general</span> are commonly used in data analytics and included for completeness.
+          </p>
+        </div>
+      </section>
+
+      <!-- =========================
+           EDUCATION
+           ========================= -->
+      <section class="section reveal" id="education" aria-labelledby="edu-title">
+        <div class="section__head">
+          <h2 id="edu-title">Education &amp; Qualifications</h2>
+          <p class="muted">Academic background (as provided).</p>
+        </div>
+
+        <div class="grid-2">
+          <article class="card">
+            <h3 class="card__title">University of the West of Scotland</h3>
+            <p class="muted">MSc, Information Technology with Data Analytics</p>
+            <p class="meta">2025</p>
+          </article>
+
+          <article class="card">
+            <h3 class="card__title">Delta State University</h3>
+            <p class="muted">Bachelor’s Degree, Human Kinetics Education</p>
+            <p class="meta">2022</p>
+          </article>
+
+          <article class="card">
+            <h3 class="card__title">Delta State University</h3>
+            <p class="muted">Diploma, Health, Safety and Environmental Education</p>
+            <p class="meta">2020</p>
+          </article>
+
+          <article class="card card--subtle">
+            <h3 class="card__title">Focus Areas</h3>
+            <ul class="bullets">
+              <li>IT + data analytics foundations</li>
+              <li>Reporting and dashboarding mindset</li>
+              <li>Practical problem-solving &amp; support experience</li>
+            </ul>
+            <p class="hint">This is a summary based on your provided education titles—no added achievements.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- =========================
+           CERTIFICATIONS (FULL)
+           ========================= -->
+      <section class="section reveal" id="certifications" aria-labelledby="cert-title">
+        <div class="section__head">
+          <h2 id="cert-title">Certifications</h2>
+          <p class="muted">Full list (as provided).</p>
+        </div>
+
+        <div class="card">
+          <div class="cert-grid" role="list">
+            <div class="cert" role="listitem">
+              <p class="cert__title">Certificate of Completion (Intern- Growth School)</p>
+              <p class="cert__meta">2026</p>
+            </div>
+
+            <div class="cert" role="listitem">
+              <p class="cert__title">HCIA Datacom Certification (Huawei)</p>
+              <p class="cert__meta">November 2024</p>
+            </div>
+
+            <div class="cert" role="listitem">
+              <p class="cert__title">National Youth Service Corp (NYSC Certificate)</p>
+              <p class="cert__meta">August 2024</p>
+            </div>
+
+            <div class="cert" role="listitem">
+              <p class="cert__title">Certificate of Apprenticeship (Thetasoft)</p>
+              <p class="cert__meta">May 2024</p>
+            </div>
+
+            <div class="cert" role="listitem">
+              <p class="cert__title">Certificate of Apprenticeship (Thetasoft)</p>
+              <p class="cert__meta">May 2023</p>
+            </div>
+
+            <div class="cert" role="listitem">
+              <p class="cert__title">Internet Communications and Technology Services (ILT)</p>
+              <p class="cert__meta">December 2020</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================
+           PROJECTS (PLACEHOLDERS)
+           ========================= -->
+      <section class="section reveal" id="projects" aria-labelledby="projects-title">
+        <div class="section__head">
+          <h2 id="projects-title">Projects</h2>
+          <p class="muted">
+            Examples to replace with your real work (placeholders only — no invented outcomes).
+          </p>
+        </div>
+
+        <div class="grid-2">
+          <article class="card">
+            <h3 class="card__title">Project 1 (placeholder)</h3>
+            <p class="muted">Add a short description: dataset, goal, and what you built (dashboard/report/analysis).</p>
+            <div class="card__actions">
+              <a class="btn btn--ghost" href="#" aria-disabled="true">Live demo</a>
+              <a class="btn btn--ghost" href="#" aria-disabled="true">Repo</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <h3 class="card__title">Project 2 (placeholder)</h3>
+            <p class="muted">Add a short description: tools used (SQL/Python/BI) and what the audience learned.</p>
+            <div class="card__actions">
+              <a class="btn btn--ghost" href="#" aria-disabled="true">Live demo</a>
+              <a class="btn btn--ghost" href="#" aria-disabled="true">Repo</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <h3 class="card__title">Project 3 (placeholder)</h3>
+            <p class="muted">Add a short description: cleaning steps, KPIs, and the final output format.</p>
+            <div class="card__actions">
+              <a class="btn btn--ghost" href="#" aria-disabled="true">Live demo</a>
+              <a class="btn btn--ghost" href="#" aria-disabled="true">Repo</a>
+            </div>
+          </article>
+
+          <article class="card card--subtle">
+            <h3 class="card__title">Tip</h3>
+            <ul class="bullets">
+              <li>Include 1 screenshot per project later (optional).</li>
+              <li>Link Tableau Public dashboards and GitHub repos.</li>
+              <li>Keep descriptions short and outcome-focused (no exaggeration).</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <!-- =========================
+           CONTACT (FORM)
+           ========================= -->
+      <section class="section reveal" id="contact" aria-labelledby="contact-title">
+        <div class="section__head">
+          <h2 id="contact-title">Contact</h2>
+          <p class="muted">This form validates inputs and shows a success message (no backend).</p>
+        </div>
+
+        <div class="grid-2">
+          <article class="card">
+            <h3 class="card__title">Send a message</h3>
+
+            <form id="contactForm" novalidate>
+              <div class="field">
+                <label for="fullName">Full name</label>
+                <input id="fullName" name="fullName" type="text" autocomplete="name"
+                       required minlength="2" aria-describedby="errName" />
+                <p class="field__error" id="errName" aria-live="polite"></p>
+              </div>
+
+              <div class="field">
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" autocomplete="email"
+                       required aria-describedby="errEmail" />
+                <p class="field__error" id="errEmail" aria-live="polite"></p>
+              </div>
+
+              <div class="field">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" required minlength="10"
+                          aria-describedby="errMessage"></textarea>
+                <p class="field__error" id="errMessage" aria-live="polite"></p>
+              </div>
+
+              <div class="form-actions">
+                <button class="btn btn--primary" type="submit">
+                  <span class="btn__icon" aria-hidden="true">
+                    <!-- send icon -->
+                    <svg viewBox="0 0 24 24" class="icon">
+                      <path d="M22 2 11 13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                      <path d="M22 2 15 22l-4-9-9-4 20-7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+                    </svg>
+                  </span>
+                  Submit
+                </button>
+
+                <button class="btn btn--ghost" type="reset">Reset</button>
+              </div>
+
+              <p class="hint" id="formHint" aria-live="polite"></p>
+            </form>
+          </article>
+
+          <article class="card card--subtle">
+            <h3 class="card__title">Direct contact</h3>
+            <ul class="bullets">
+              <li><strong>Email:</strong> <a href="mailto:[your.email@example.com]">[your.email@example.com]</a></li>
+              <li><strong>Phone:</strong> <a href="tel:[+44...]">[+44 ...]</a></li>
+              <li><strong>LinkedIn:</strong> <a href="https://linkedin.com/in/your-handle" target="_blank" rel="noopener noreferrer">your-handle</a></li>
+              <li><strong>GitHub:</strong> <a href="https://github.com/your-handle" target="_blank" rel="noopener noreferrer">your-handle</a></li>
+              <li><strong>Tableau:</strong> <a href="https://public.tableau.com/app/profile/your-handle" target="_blank" rel="noopener noreferrer">your-handle</a></li>
+            </ul>
+            <p class="hint">Replace placeholders with your real links/handles.</p>
+          </article>
+        </div>
+      </section>
+
+      <footer class="footer reveal">
+        <p class="muted small">
+          &copy; <span id="year"></span> [YOUR NAME]. Built with HTML, CSS, and vanilla JavaScript.
+        </p>
+      </footer>
+    </main>
+  </div>
+
+  <!-- Toast (non-intrusive feedback) -->
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
